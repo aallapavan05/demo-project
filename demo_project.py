@@ -3,7 +3,7 @@ import random
 number = random.randint(1, 100)
 attempts = 0
 
-print("🎯 Welcome to the Number Guessing Game!")
+print(" Welcome to the Number Guessing Game!")
 print("Guess a number between 1 and 100")
 
 while True:
@@ -15,5 +15,5 @@ while True:
     elif guess > number:
         print("Too high! Try again.")
     else:
-        print(f"🎉 Correct! You guessed it in {attempts} tries.")
+        print(f" Correct! You guessed it in {attempts} tries.")
         break
